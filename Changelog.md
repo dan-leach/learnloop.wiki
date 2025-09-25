@@ -4,6 +4,11 @@ See also:
 
 - [API changelog](https://github.com/dan-leach/learnloop-api/wiki/Changelog)
 
+## [v6.2] - 2025-09-25 11:20
+
+### Added
+- 'New' label added to interaction card on home page
+
 ## [v6.1] - 2025-09-15 13:50
 
 ### Changed
