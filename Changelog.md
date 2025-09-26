@@ -4,6 +4,11 @@ See also:
 
 - [API changelog](https://github.com/dan-leach/learnloop-api/wiki/Changelog)
 
+## [v6.3] - 2025-09-26 14:00
+
+### Changed
+- Fixed bug preventing certificate download when 'other' region selected
+
 ## [v6.2] - 2025-09-25 11:20
 
 ### Added
